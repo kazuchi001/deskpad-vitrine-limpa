@@ -1,6 +1,10 @@
-# DeskPad
+# DeskPad: modo desktop para Android no monitor
 
-Transforme um celular Android com saída de vídeo e um monitor externo num desktop com janelas, biblioteca de jogos e o assistente Nexus. O DeskPad é gratuito. Jogos de PC dependem de um executor compatível: o DeskPad não é um emulador.
+O DeskPad é um app gratuito que coloca um desktop com janelas, barra de tarefas e biblioteca de jogos no monitor ou na TV. Tudo roda no celular Android: não precisa de PC nem de trocar a ROM. O celular vira um painel de controle e você usa mouse e teclado na tela grande.
+
+[**Baixar APK oficial do DeskPad**](../../releases/download/v2.44-r15/DeskPad-2.44-r15.apk)
+
+**Compatibilidade:** Android 8.0 ou mais recente, ARM64 e saída de vídeo compatível. O RedMagic 11 Pro+ é o aparelho de referência. O DeskPad não é um emulador; jogos de PC precisam de um executor compatível.
 
 **Versão escolhida para o canal estável:** 2.44 r15 · código 159 · ARM64 · Android 8.0 ou posterior (API 26); alvo e compilação API 34. O APK assinado e seu SHA-256 já estão disponíveis na [Release 2.44 r15](../../releases/tag/v2.44-r15).
 
