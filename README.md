@@ -2,7 +2,7 @@
 
 Transforme um celular Android com saída de vídeo e um monitor externo num desktop com janelas, biblioteca de jogos e o assistente Nexus. O DeskPad é gratuito. Jogos de PC dependem de um executor compatível: o DeskPad não é um emulador.
 
-**Versão escolhida para o canal estável:** 2.44 r15 · código 159 · ARM64 · Android 8.0 ou posterior (API 26); alvo e compilação API 34. O APK assinado e seu SHA-256 serão disponibilizados em [Releases](../../releases) após a liberação.
+**Versão escolhida para o canal estável:** 2.44 r15 · código 159 · ARM64 · Android 8.0 ou posterior (API 26); alvo e compilação API 34. O APK assinado e seu SHA-256 já estão disponíveis na [Release 2.44 r15](../../releases/tag/v2.44-r15).
 
 ## O que ele faz
 
@@ -19,7 +19,7 @@ Transforme um celular Android com saída de vídeo e um monitor externo num desk
 ## Requisitos e instalação
 
 - Celular ARM64 com Android 8.0 ou mais recente e saída de vídeo compatível; monitor ou TV, adaptador e mouse/teclado. Controle é opcional. Aparelho de referência: **RedMagic 11 Pro+**.
-- Baixe o APK assinado no canal oficial quando a Release estiver disponível. Faça backup e instale por cima; não desinstale para contornar erro de assinatura.
+- [Baixe o APK assinado](../../releases/download/v2.44-r15/DeskPad-2.44-r15.apk) pela vitrine oficial. Faça backup e instale por cima; não desinstale para contornar erro de assinatura.
 - Conecte o monitor e conceda apenas as permissões dos recursos que quiser usar. Recursos que dependem de Shizuku podem ficar indisponíveis sem ele.
 - Confira o pacote `com.deskpad.app` e o SHA-256 informado na Release.
 
